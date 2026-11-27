@@ -2,7 +2,7 @@
 function Footer() {
   return (
     <footer className="site-footer">
-      <p className="footer-marca">Loja de Armas Brancas</p>
+      <p className="footer-marca">Loja de Armamentos</p>
       <p className="footer-creditos">
         Desenvolvido por{' '}
         <a
