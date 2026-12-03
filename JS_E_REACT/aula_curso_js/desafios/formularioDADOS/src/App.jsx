@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import FormularioAluno from './FormularioAluno';
-import TabelaAlunos from './TabelaAlunos';
-import FiltroCurso from './FiltroCurso';
+import FormularioAluno from './components/FormularioAluno';
+import TabelaAlunos from './components/TabelaAlunos';
+import FiltroCurso from './components/FiltroCurso';
 
 export default function App() {
   // Estado inicial do formulário
